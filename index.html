@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>HogarPlus | Encuentra tu hogar</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+
+            <h1>🏠 HogarPlus</h1>
+
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#propiedades">Propiedades</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+
+        </nav>
+    </header>
+
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="hero">
+
+            <div class="hero-content">
+
+                <p class="tag">
+                    ENCUENTRA TU PRÓXIMO HOGAR
+                </p>
+
+                <h2>
+                    Encuentra el lugar perfecto para ti
+                </h2>
+
+                <p class="hero-description">
+                    Explora casas, departamentos y habitaciones
+                    disponibles para alquiler.
+                </p>
+
+
+                <!-- BUSCADOR -->
+                <div class="search-box">
+
+                    <input
+                        type="text"
+                        id="busqueda"
+                        placeholder="Buscar por distrito..."
+                    >
+
+                    <select id="tipo">
+
+                        <option value="todos">
+                            Todos
+                        </option>
+
+                        <option value="departamento">
+                            Departamento
+                        </option>
+
+                        <option value="casa">
+                            Casa
+                        </option>
+
+                        <option value="habitacion">
+                            Habitación
+                        </option>
+
+                    </select>
+
+
+                    <button onclick="buscarPropiedades()">
+                        🔍 Buscar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROPIEDADES -->
+        <section
+            id="propiedades"
+            class="properties"
+        >
+
+            <div class="section-title">
+
+                <p>
+                    PROPIEDADES DESTACADAS
+                </p>
+
+                <h2>
+                    Encuentra tu próximo hogar
+                </h2>
+
+            </div>
+
+
+            <div
+                id="lista-propiedades"
+                class="property-grid"
+            >
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACTO -->
+        <section
+            id="contacto"
+            class="contact"
+        >
+
+            <h2>
+                ¿Buscas una propiedad?
+            </h2>
+
+            <p>
+                Encuentra opciones que se adapten a tus necesidades.
+            </p>
+
+            <button onclick="contactar()">
+                📩 Contactarnos
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 HogarPlus | Proyecto web
+        </p>
+
+    </footer>
+
+
+    <!-- MODAL -->
+    <div
+        id="modal"
+        class="modal"
+    >
+
+        <div class="modal-content">
+
+            <button
+                class="close"
+                onclick="cerrarModal()"
+            >
+                &times;
+            </button>
+
+
+            <img
+                id="modal-imagen"
+                src=""
+                alt="Propiedad"
+            >
+
+
+            <h2 id="modal-nombre"></h2>
+
+            <p id="modal-distrito"></p>
+
+            <p id="modal-habitaciones"></p>
+
+            <p id="modal-banos"></p>
+
+            <h3 id="modal-precio"></h3>
+
+
+            <button
+                onclick="cerrarModal()"
+            >
+                Cerrar
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
